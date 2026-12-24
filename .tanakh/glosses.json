@@ -3,11 +3,11 @@
 "language": "tap",
 "source": {
 "repo": "larsgson/make-tanakh-work",
-"commit": "11031214",
+"commit": "d69accc2",
 "editions": [
 "tap_BSB"
 ],
-"chapters": 61
+"chapters": 83
 },
 "licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
 "lexemes": {
@@ -45,6 +45,14 @@
 [
 "bakinoone",
 1
+],
+[
+"byakipua",
+1
+],
+[
+"naakwinoonene",
+1
 ]
 ],
 "hbo:0014": [
@@ -80,7 +88,7 @@
 "hbo:0060": [
 [
 "malilo",
-1
+2
 ]
 ],
 "hbo:0065": [
@@ -92,7 +100,7 @@
 "hbo:0068": [
 [
 "mabue",
-5
+6
 ],
 [
 "libue",
@@ -115,6 +123,24 @@
 [
 "kibinda",
 2
+],
+[
+"mulopue",
+1
+]
+],
+"hbo:0120": [
+[
+"bantu",
+5
+],
+[
+"muntu",
+2
+],
+[
+"mwalalume",
+1
 ]
 ],
 "hbo:0121a": [
@@ -155,6 +181,10 @@
 ],
 "hbo:0157": [
 [
+"aliwatona",
+2
+],
+[
 "ukamutone",
 1
 ],
@@ -163,7 +193,17 @@
 1
 ]
 ],
+"hbo:0160": [
+[
+"kutona",
+1
+]
+],
 "hbo:0168": [
+[
+"tabernakulo",
+2
+],
 [
 "maema",
 2
@@ -179,16 +219,12 @@
 [
 "wa tabernakulo",
 1
-],
-[
-"tabernakulo",
-1
 ]
 ],
 "hbo:0175": [
 [
 "haruni",
-6
+7
 ],
 [
 "bakua haruni",
@@ -198,6 +234,12 @@
 "hbo:0176": [
 [
 "ao",
+1
+]
+],
+"hbo:0178": [
+[
+"balibalanda",
 1
 ]
 ],
@@ -257,14 +299,20 @@
 1
 ]
 ],
+"hbo:0247": [
+[
+"naakakupeela maka",
+1
+]
+],
 "hbo:0251": [
 [
-"bakuluube",
+"mukuluubo",
 3
 ],
 [
-"mukuluubo",
-2
+"bakuluube",
+3
 ],
 [
 "na bene",
@@ -288,11 +336,19 @@
 "hbo:0259": [
 [
 "umo",
-6
+7
 ],
 [
 "lumo",
 2
+],
+[
+"imo",
+2
+],
+[
+"limo",
+1
 ],
 [
 "kubalua",
@@ -309,13 +365,29 @@
 [
 "unge",
 1
+]
 ],
+"hbo:0268": [
 [
-"imo",
+"kyamba",
+1
+]
+],
+"hbo:0270": [
+[
+"kwaakankwata",
 1
 ],
 [
-"inge",
+"kukwata",
+1
+],
+[
+"likwatua",
+1
+],
+[
+"tukwatua",
 1
 ]
 ],
@@ -359,11 +431,21 @@
 [
 "bange",
 7
+],
+[
+"unge",
+1
 ]
 ],
 "hbo:0314": [
 [
 "ilimukwiza",
+1
+]
+],
+"hbo:0319": [
+[
+"mpeleezio",
 1
 ]
 ],
@@ -395,6 +477,10 @@
 [
 "syani",
 1
+],
+[
+"kisinka",
+1
 ]
 ],
 "hbo:0357": [
@@ -412,11 +498,15 @@
 "hbo:0369": [
 [
 "tekwaali",
-10
+11
 ],
 [
 "tekuli",
-4
+9
+],
+[
+"tebakili",
+2
 ],
 [
 "temuli",
@@ -431,21 +521,21 @@
 1
 ],
 [
-"teukaba",
+"lukaali tekanabe",
 1
 ],
 [
-"temwaali",
+"teuli",
 1
 ]
 ],
 "hbo:0376": [
 [
-"balalume",
-20
+"muntu",
+21
 ],
 [
-"muntu",
+"balalume",
 20
 ],
 [
@@ -515,6 +605,10 @@
 ],
 "hbo:0408": [
 [
+"tekuti",
+2
+],
+[
 "tekubatiina",
 2
 ],
@@ -537,30 +631,26 @@
 [
 "tekubalekelela",
 1
-],
-[
-"tekuti",
-1
 ]
 ],
 "hbo:0410": [
 [
 "leza",
-1
+3
 ]
 ],
 "hbo:0413": [
 [
 "kuli",
-25
+28
 ],
 [
 "ku",
-12
+17
 ],
 [
 "mu",
-12
+13
 ],
 [
 "waabaanine",
@@ -571,15 +661,15 @@
 8
 ],
 [
+"pa",
+3
+],
+[
+"musa",
+2
+],
+[
 "na",
-2
-],
-[
-"kumwana",
-2
-],
-[
-"undikukwana",
 2
 ]
 ],
@@ -602,7 +692,7 @@
 ],
 [
 "baba",
-1
+2
 ],
 [
 "ezi",
@@ -616,11 +706,11 @@
 "hbo:0430": [
 [
 "leza",
-53
+58
 ],
 [
 "baleza",
-12
+13
 ]
 ],
 "hbo:0452": [
@@ -650,7 +740,7 @@
 "hbo:0505": [
 [
 "nfu",
-2
+3
 ],
 [
 "baabweleele",
@@ -673,12 +763,16 @@
 [
 "nghina",
 2
+],
+[
+"yangu",
+1
 ]
 ],
 "hbo:0518": [
 [
 "kine",
-13
+15
 ],
 [
 "ao",
@@ -715,6 +809,12 @@
 1
 ]
 ],
+"hbo:0526": [
+[
+"amoni",
+1
+]
+],
 "hbo:0539": [
 [
 "tebanketekele",
@@ -746,7 +846,7 @@
 ],
 [
 "waamwanine",
-24
+26
 ],
 [
 "waabaanine",
@@ -754,11 +854,11 @@
 ],
 [
 "walanda",
-7
+8
 ],
 [
 "kulanda",
-5
+6
 ],
 [
 "waalandile",
@@ -793,6 +893,10 @@
 [
 "musitaki",
 2
+],
+[
+"pi",
+2
 ]
 ],
 "hbo:0587": [
@@ -804,7 +908,7 @@
 "hbo:0589": [
 [
 "nene",
-8
+12
 ],
 [
 "lyane ne",
@@ -812,6 +916,22 @@
 ],
 [
 "kinaakapeela",
+1
+],
+[
+"lunaalangulukile",
+1
+],
+[
+"naalandile",
+1
+],
+[
+"wane",
+1
+],
+[
+"naabambile",
 1
 ]
 ],
@@ -824,7 +944,7 @@
 "hbo:0595": [
 [
 "nene",
-9
+10
 ],
 [
 "unakwana",
@@ -881,6 +1001,10 @@
 [
 "kukila",
 1
+],
+[
+"anzia",
+1
 ]
 ],
 "hbo:0639": [
@@ -902,6 +1026,22 @@
 "hbo:0657": [
 [
 "inzi",
+1
+],
+[
+"tekuli",
+1
+]
+],
+"hbo:0665": [
+[
+"mito",
+1
+]
+],
+"hbo:0680": [
+[
+"nsyaakiikaniizie",
 1
 ]
 ],
@@ -944,7 +1084,7 @@
 "hbo:0727": [
 [
 "lisanduku",
-7
+8
 ],
 [
 "lisanduku lya",
@@ -988,17 +1128,29 @@
 "hbo:0776": [
 [
 "kyalo",
-65
+67
 ],
 [
 "pansi",
-3
+4
+]
+],
+"hbo:0779": [
+[
+"atiipue",
+1
 ]
 ],
 "hbo:0784": [
 [
 "mulilo",
-6
+8
+]
+],
+"hbo:0795": [
+[
+"ashdodi",
+2
 ]
 ],
 "hbo:0801": [
@@ -1014,7 +1166,7 @@
 ],
 [
 "mwanakazi",
-4
+5
 ],
 [
 "muka",
@@ -1036,7 +1188,7 @@
 "hbo:0804": [
 [
 "asuria",
-3
+4
 ]
 ],
 "hbo:0817": [
@@ -1054,11 +1206,11 @@
 "hbo:0834": [
 [
 "nga",
-11
+12
 ],
 [
 "pantu",
-6
+7
 ],
 [
 "bali",
@@ -1073,15 +1225,15 @@
 3
 ],
 [
+"ili",
+2
+],
+[
 "kitwaile",
 2
 ],
 [
 "kinaalapiile",
-2
-],
-[
-"kiwaakengila",
 2
 ]
 ],
@@ -1103,8 +1255,16 @@
 2
 ],
 [
+"nzoka",
+2
+],
+[
 "waabafumiizie",
 2
+],
+[
+"akaileete",
+1
 ],
 [
 "bakabizizie",
@@ -1120,14 +1280,6 @@
 ],
 [
 "kututwala",
-1
-],
-[
-"alikututwala",
-1
-],
-[
-"babatoote",
 1
 ]
 ],
@@ -1174,7 +1326,7 @@
 "hbo:0859": [
 [
 "wewe",
-14
+18
 ],
 [
 "kiwaakengila",
@@ -1190,6 +1342,10 @@
 ],
 [
 "waakaba",
+1
+],
+[
+"usilemeene",
 1
 ]
 ],
@@ -1216,26 +1372,26 @@
 "hbo:0871a": [
 [
 "mu",
-119
+137
 ],
 [
 "na",
-32
+37
 ],
 [
 "ku",
-22
+23
 ],
 [
 "pa",
-19
-],
-[
-"busiku",
-6
+21
 ],
 [
 "pakati",
+9
+],
+[
+"busiku",
 6
 ],
 [
@@ -1243,7 +1399,7 @@
 5
 ],
 [
-"kupitila",
+"musita",
 4
 ]
 ],
@@ -1281,6 +1437,12 @@
 1
 ]
 ],
+"hbo:0929": [
+[
+"biteekua",
+1
+]
+],
 "hbo:0935": [
 [
 "baingiile",
@@ -1311,8 +1473,8 @@
 2
 ],
 [
-"twaile",
-1
+"lwaizile",
+2
 ]
 ],
 "hbo:0953": [
@@ -1367,14 +1529,36 @@
 1
 ]
 ],
+"hbo:0982": [
+[
+"aliwaketekela",
+1
+]
+],
+"hbo:0990": [
+[
+"livumo",
+1
+]
+],
+"hbo:0995": [
+[
+"umanine",
+1
+]
+],
 "hbo:1004": [
 [
 "nghanda",
-28
+31
 ],
 [
 "lupua",
 2
+],
+[
+"kyamba",
+1
 ]
 ],
 "hbo:1008": [
@@ -1417,6 +1601,12 @@
 1
 ]
 ],
+"hbo:1060": [
+[
+"mabeli",
+1
+]
+],
 "hbo:1061": [
 [
 "wa ya mambo",
@@ -1449,16 +1639,20 @@
 [
 "nkendo",
 1
+],
+[
+"peulu",
+1
 ]
 ],
 "hbo:1121": [
 [
 "baizraeli",
-21
+23
 ],
 [
 "mwana",
-9
+10
 ],
 [
 "baana",
@@ -1473,16 +1667,16 @@
 5
 ],
 [
+"bantu",
+4
+],
+[
 "lya baizraeli",
 3
 ],
 [
 "ba amoni",
 2
-],
-[
-"bantu ba",
-1
 ]
 ],
 "hbo:1129": [
@@ -1505,6 +1699,10 @@
 [
 "kumukuulila",
 1
+],
+[
+"naaikuuliile",
+1
 ]
 ],
 "hbo:1144": [
@@ -1514,6 +1712,10 @@
 ]
 ],
 "hbo:1157": [
+[
+"waabapepeele",
+1
+],
 [
 "pa",
 1
@@ -1558,7 +1760,7 @@
 "hbo:1241": [
 [
 "nghombe",
-1
+3
 ]
 ],
 "hbo:1242": [
@@ -1571,6 +1773,16 @@
 [
 "waamulombele",
 1
+],
+[
+"kinaakebakeba",
+1
+]
+],
+"hbo:1254": [
+[
+"bunaakulengele",
+1
 ]
 ],
 "hbo:1259": [
@@ -1582,6 +1794,12 @@
 "hbo:1262": [
 [
 "taaliile",
+1
+]
+],
+"hbo:1272": [
+[
+"ndikubutukila",
 1
 ]
 ],
@@ -1618,7 +1836,11 @@
 "hbo:1320": [
 [
 "mubili",
-4
+5
+],
+[
+"munofu",
+2
 ],
 [
 "minofu",
@@ -1629,11 +1851,21 @@
 [
 "mwina",
 2
+],
+[
+"mwanakazi",
+1
 ]
 ],
 "hbo:1339": [
 [
 "batisheba",
+1
+]
+],
+"hbo:1361": [
+[
+"waaleepele",
 1
 ]
 ],
@@ -1667,6 +1899,12 @@
 [
 "gibeoni",
 7
+]
+],
+"hbo:1397": [
+[
+"muntu",
+1
 ]
 ],
 "hbo:1404": [
@@ -1717,6 +1955,10 @@
 2
 ],
 [
+"mukulu",
+2
+],
+[
 "kikata",
 2
 ],
@@ -1729,10 +1971,6 @@
 1
 ],
 [
-"mukulu",
-1
-],
-[
 "bakindami",
 1
 ]
@@ -1740,6 +1978,10 @@
 "hbo:1431": [
 [
 "mukata",
+1
+],
+[
+"naakitile ikata",
 1
 ]
 ],
@@ -1813,6 +2055,12 @@
 1
 ]
 ],
+"hbo:1564": [
+[
+"nsinabumbue",
+1
+]
+],
 "hbo:1568": [
 [
 "gileadi",
@@ -1826,7 +2074,7 @@
 ],
 [
 "ni",
-2
+4
 ],
 [
 "kale",
@@ -1919,26 +2167,26 @@
 2
 ],
 [
+"landa",
+1
+],
+[
+"mwane",
+1
+],
+[
 "vimwalanda",
 1
 ],
 [
 "mulande",
 1
-],
-[
-"vi aakulaile",
-1
-],
-[
-"waalandile",
-1
 ]
 ],
 "hbo:1697": [
 [
 "keebo",
-19
+20
 ],
 [
 "twebo",
@@ -1981,15 +2229,29 @@
 2
 ]
 ],
+"hbo:1709": [
+[
+"lisabi",
+1
+]
+],
 "hbo:1732": [
 [
 "daudi",
-37
+38
+],
+[
+"yawe",
+1
 ]
 ],
 "hbo:1755": [
 [
 "luvyalo",
+2
+],
+[
+"lunge",
 1
 ]
 ],
@@ -2024,7 +2286,13 @@
 "hbo:1818": [
 [
 "mulopa",
-2
+4
+]
+],
+"hbo:1819": [
+[
+"naakaikitila",
+1
 ]
 ],
 "hbo:1826": [
@@ -2049,6 +2317,12 @@
 3
 ]
 ],
+"hbo:1847": [
+[
+"bukengezi",
+1
+]
+],
 "hbo:1847b": [
 [
 "kumanina",
@@ -2068,7 +2342,7 @@
 "hbo:1870": [
 [
 "nzila",
-12
+13
 ],
 [
 "kuya lwendo",
@@ -2085,18 +2359,26 @@
 ],
 "hbo:1875": [
 [
+"aliwakeba",
+1
+],
+[
 "kwipuzia",
+1
+],
+[
+"kukeba",
 1
 ]
 ],
 "hbo:1886a": [
 [
 "bantu",
-42
+50
 ],
 [
 "kyalo",
-33
+34
 ],
 [
 "likolo",
@@ -2135,12 +2417,16 @@
 [
 "kine",
 1
+],
+[
+"ati",
+1
 ]
 ],
 "hbo:1886c": [
 [
 "ku",
-9
+10
 ],
 [
 "kiwaakengila",
@@ -2213,6 +2499,16 @@
 [
 "tupeele",
 1
+],
+[
+"bubi",
+1
+]
+],
+"hbo:1892": [
+[
+"mpuni",
+3
 ]
 ],
 "hbo:1930a": [
@@ -2222,6 +2518,10 @@
 ],
 [
 "kakue",
+1
+],
+[
+"kukibiika",
 1
 ],
 [
@@ -2243,16 +2543,16 @@
 [
 "ye",
 1
-],
-[
-"kumuleeta",
-1
 ]
 ],
 "hbo:1931": [
 [
 "wene",
 6
+],
+[
+"i",
+4
 ],
 [
 "bobo",
@@ -2264,10 +2564,6 @@
 ],
 [
 "bali",
-3
-],
-[
-"i",
 3
 ],
 [
@@ -2293,6 +2589,10 @@
 2
 ],
 [
+"buli",
+1
+],
+[
 "vikili",
 1
 ],
@@ -2310,10 +2610,6 @@
 ],
 [
 "tauli",
-1
-],
-[
-"rahabu",
 1
 ]
 ],
@@ -2335,11 +2631,11 @@
 7
 ],
 [
-"baakaba",
-2
+"waakaba",
+3
 ],
 [
-"waakaba",
+"baakaba",
 2
 ],
 [
@@ -2347,19 +2643,19 @@
 2
 ],
 [
+"kyaali",
+2
+],
+[
 "lu aali",
 2
 ],
 [
+"kaizile",
+2
+],
+[
 "bakaba",
-1
-],
-[
-"takaba",
-1
-],
-[
-"abe",
 1
 ]
 ],
@@ -2377,6 +2673,10 @@
 4
 ],
 [
+"kuya",
+3
+],
+[
 "waile",
 3
 ],
@@ -2390,10 +2690,6 @@
 ],
 [
 "aye",
-2
-],
-[
-"uye",
 2
 ]
 ],
@@ -2441,11 +2737,21 @@
 [
 "bantu",
 1
+],
+[
+"bunonsi",
+1
 ]
 ],
 "hbo:2000": [
 [
 "waabatoobwele",
+1
+]
+],
+"hbo:2005": [
+[
+"mona",
 1
 ]
 ],
@@ -2468,7 +2774,7 @@
 "hbo:2009": [
 [
 "mona",
-3
+5
 ],
 [
 "baba",
@@ -2498,11 +2804,11 @@
 "hbo:2022": [
 [
 "lupili",
-5
+6
 ],
 [
 "mpili",
-4
+5
 ]
 ],
 "hbo:2026": [
@@ -2533,30 +2839,36 @@
 1
 ]
 ],
+"hbo:2048a": [
+[
+"ubeepue",
+1
+]
+],
 "hbo:2050b": [
 [
 "ni",
-90
+94
 ],
 [
 "inzi",
-26
+29
 ],
 [
 "kabili",
 18
 ],
 [
+"ao",
+15
+],
+[
 "kupwako",
-12
+13
 ],
 [
 "pakako",
-7
-],
-[
-"ao",
-5
+8
 ],
 [
 "waamwanine",
@@ -2573,31 +2885,31 @@
 29
 ],
 [
+"wakue",
+18
+],
+[
 "bakue",
 17
 ],
 [
-"wakue",
-12
-],
-[
 "bwakue",
-8
+11
 ],
 [
 "kyakue",
-6
+8
 ],
 [
 "kwakue",
-5
+6
+],
+[
+"akue",
+6
 ],
 [
 "babo",
-5
-],
-[
-"nakue",
 5
 ]
 ],
@@ -2607,16 +2919,16 @@
 6
 ],
 [
+"ozu",
+2
+],
+[
 "ono",
 2
 ],
 [
 "evi",
 2
-],
-[
-"ozu",
-1
 ]
 ],
 "hbo:2074": [
@@ -2635,6 +2947,10 @@
 [
 "baba",
 8
+],
+[
+"keki",
+4
 ],
 [
 "ozu",
@@ -2659,10 +2975,6 @@
 [
 "kaka",
 1
-],
-[
-"leli",
-1
 ]
 ],
 "hbo:2091": [
@@ -2685,6 +2997,10 @@
 [
 "inga",
 1
+],
+[
+"inga sie",
+1
 ]
 ],
 "hbo:2115": [
@@ -2699,13 +3015,33 @@
 1
 ],
 [
+"mulanguluke",
+1
+],
+[
 "nkalangakane",
+1
+]
+],
+"hbo:2143": [
+[
+"balangulukua",
 1
 ]
 ],
 "hbo:2145": [
 [
+"nghombe ndume",
+1
+],
+[
 "kilume",
+1
+]
+],
+"hbo:2146": [
+[
+"kulangulukua",
 1
 ]
 ],
@@ -2748,6 +3084,12 @@
 "hbo:2209": [
 [
 "mukote",
+1
+]
+],
+"hbo:2220": [
+[
+"maka",
 1
 ]
 ],
@@ -2799,6 +3141,18 @@
 1
 ]
 ],
+"hbo:2266": [
+[
+"aliwakaka",
+1
+]
+],
+"hbo:2267": [
+[
+"bunghanga",
+1
+]
+],
 "hbo:2275": [
 [
 "hebroni",
@@ -2838,6 +3192,10 @@
 "hbo:2342a": [
 [
 "kumuuma",
+1
+],
+[
+"teunalenge",
 1
 ]
 ],
@@ -2887,6 +3245,10 @@
 ],
 "hbo:2398": [
 [
+"twakiluvia",
+1
+],
+[
 "nakibala",
 1
 ],
@@ -2897,16 +3259,20 @@
 [
 "baabalile",
 1
+],
+[
+"waaluviizie",
+1
 ]
 ],
 "hbo:2403": [
 [
-"kibalo",
+"bibalo",
 3
 ],
 [
-"bibalo",
-2
+"kibalo",
+3
 ]
 ],
 "hbo:2406": [
@@ -2922,12 +3288,20 @@
 ],
 [
 "bukose",
-3
+4
+],
+[
+"bakose",
+1
 ]
 ],
 "hbo:2416a": [
 [
 "bukose",
+1
+],
+[
+"bakose",
 1
 ]
 ],
@@ -2935,6 +3309,14 @@
 [
 "ukose",
 2
+],
+[
+"waakaba bukose",
+1
+],
+[
+"bukose",
+1
 ],
 [
 "bakose",
@@ -2953,6 +3335,28 @@
 [
 "balukale",
 1
+]
+],
+"hbo:2449": [
+[
+"mulangue",
+1
+]
+],
+"hbo:2450": [
+[
+"muntu mulangue",
+1
+],
+[
+"mulangue",
+1
+]
+],
+"hbo:2451": [
+[
+"mulangue",
+3
 ]
 ],
 "hbo:2461": [
@@ -2985,6 +3389,12 @@
 1
 ]
 ],
+"hbo:2490": [
+[
+"naakupoozele kizuuke",
+1
+]
+],
 "hbo:2490a": [
 [
 "waalasilue",
@@ -3013,6 +3423,14 @@
 [
 "kabambo",
 1
+],
+[
+"kilambu",
+1
+],
+[
+"kantu",
+1
 ]
 ],
 "hbo:2534": [
@@ -3040,6 +3458,10 @@
 "hbo:2555": [
 [
 "bulwani",
+1
+],
+[
+"bukabooko",
 1
 ]
 ],
@@ -3171,6 +3593,10 @@
 [
 "nsokezi",
 5
+],
+[
+"muzilo",
+1
 ]
 ],
 "hbo:2719": [
@@ -3296,11 +3722,11 @@
 "hbo:2896": [
 [
 "kiweme",
-3
+4
 ],
 [
 "kyawama",
-2
+3
 ],
 [
 "tuweme",
@@ -3355,45 +3781,61 @@
 [
 "ntanzi",
 1
+],
+[
+"luyaali",
+1
 ]
 ],
 "hbo:2967a": [
 [
+"wane",
+14
+],
+[
 "nene",
-9
+12
+],
+[
+"ane",
+7
 ],
 [
 "yane",
-5
-],
-[
-"wane",
-5
+7
 ],
 [
 "mpungu",
 4
 ],
 [
-"ane",
-3
-],
-[
 "kyane",
-3
+4
 ],
 [
 "bwane",
-2
+3
 ],
 [
 "lyane",
-2
+3
 ]
 ],
 "hbo:2974": [
 [
 "nalomba",
+1
+]
+],
+"hbo:2976": [
+[
+"kutooboka",
+1
+]
+],
+"hbo:2977a": [
+[
+"yosia",
 1
 ]
 ],
@@ -3412,11 +3854,11 @@
 "hbo:3027": [
 [
 "maboko",
-19
+20
 ],
 [
 "kuboko",
-6
+8
 ],
 [
 "kupitila",
@@ -3445,6 +3887,10 @@
 ],
 "hbo:3045": [
 [
+"umanine",
+2
+],
+[
 "namanine",
 2
 ],
@@ -3454,10 +3900,6 @@
 ],
 [
 "amane",
-1
-],
-[
-"umanine",
 1
 ],
 [
@@ -3477,10 +3919,16 @@
 1
 ]
 ],
+"hbo:3049": [
+[
+"bafwile",
+1
+]
+],
 "hbo:3063": [
 [
 "yuda",
-9
+10
 ],
 [
 "bayuda",
@@ -3494,7 +3942,7 @@
 "hbo:3068": [
 [
 "yawe",
-144
+160
 ],
 [
 "kyakua yawe",
@@ -3564,11 +4012,11 @@
 "hbo:3117": [
 [
 "nsiku",
-21
+25
 ],
 [
 "busiku",
-16
+17
 ],
 [
 "lelo",
@@ -3585,6 +4033,12 @@
 1
 ]
 ],
+"hbo:3148": [
+[
+"ukata",
+1
+]
+],
 "hbo:3162a": [
 [
 "pamo",
@@ -3594,7 +4048,7 @@
 "hbo:3196": [
 [
 "divai",
-1
+2
 ]
 ],
 "hbo:3201": [
@@ -3617,12 +4071,20 @@
 [
 "teba andilue",
 1
+],
+[
+"nsivinda",
+1
 ]
 ],
 "hbo:3205": [
 [
 "waavyele",
 2
+],
+[
+"teinavyalue",
+1
 ],
 [
 "twavyalilua",
@@ -3654,10 +4116,14 @@
 "hbo:3220": [
 [
 "lyezi",
-4
+5
 ]
 ],
 "hbo:3225": [
+[
+"kuboko kulio",
+2
+],
 [
 "kulio",
 1
@@ -3727,6 +4193,12 @@
 1
 ]
 ],
+"hbo:3308": [
+[
+"kuwama",
+1
+]
+],
 "hbo:3309": [
 [
 "yafia",
@@ -3737,6 +4209,12 @@
 [
 "yefune",
 2
+]
+],
+"hbo:3314": [
+[
+"bulumba",
+1
 ]
 ],
 "hbo:3318": [
@@ -3791,6 +4269,12 @@
 3
 ]
 ],
+"hbo:3331": [
+[
+"ndaala",
+1
+]
+],
 "hbo:3332": [
 [
 "kwasuba",
@@ -3801,9 +4285,21 @@
 1
 ]
 ],
+"hbo:3335": [
+[
+"yaateaniiziwe",
+1
+]
+],
 "hbo:3364": [
 [
 "kubuuka",
+1
+]
+],
+"hbo:3369": [
+[
+"vibalibakwatua",
 1
 ]
 ],
@@ -4037,6 +4533,10 @@
 [
 "wakitupususia",
 1
+],
+[
+"kumupususia",
+1
 ]
 ],
 "hbo:3477": [
@@ -4054,7 +4554,7 @@
 "hbo:3478": [
 [
 "baizraeli",
-69
+72
 ],
 [
 "izraeli",
@@ -4081,10 +4581,16 @@
 1
 ]
 ],
+"hbo:3504": [
+[
+"kibwezia",
+1
+]
+],
 "hbo:3509a": [
 [
 "nga",
-32
+35
 ],
 [
 "kukonkana ni",
@@ -4118,34 +4624,34 @@
 "hbo:3509b": [
 [
 "obe",
-44
+49
 ],
 [
 "yobe",
-16
+17
+],
+[
+"kobe",
+11
 ],
 [
 "bobe",
-9
+10
+],
+[
+"wewe",
+7
 ],
 [
 "nobe",
 7
 ],
 [
-"wewe",
+"kyobe",
 5
 ],
 [
-"kobe",
-4
-],
-[
-"kyobe",
-4
-],
-[
-"we",
+"mukuluubo",
 3
 ]
 ],
@@ -4186,7 +4692,17 @@
 "hbo:3519": [
 [
 "bulumba",
-3
+4
+]
+],
+"hbo:3528": [
+[
+"baakaba",
+1
+],
+[
+"kale",
+1
 ]
 ],
 "hbo:3537": [
@@ -4202,7 +4718,7 @@
 "hbo:3541": [
 [
 "evi",
-4
+5
 ],
 [
 "evio",
@@ -4254,13 +4770,13 @@
 "hbo:3581": [
 [
 "maka",
-1
+2
 ]
 ],
 "hbo:3588": [
 [
 "pantu",
-45
+58
 ],
 [
 "nangue",
@@ -4300,19 +4816,19 @@
 "hbo:3605": [
 [
 "bonse",
-53
+56
 ],
 [
 "yonse",
-15
+18
 ],
 [
 "byonse",
-12
+15
 ],
 [
 "onse",
-11
+12
 ],
 [
 "lyonse",
@@ -4323,12 +4839,12 @@
 6
 ],
 [
-"tonse",
-2
+"kubalua",
+5
 ],
 [
-"lonse",
-2
+"konse",
+3
 ]
 ],
 "hbo:3612": [
@@ -4365,7 +4881,21 @@
 1
 ]
 ],
+"hbo:3629": [
+[
+"mukati",
+1
+]
+],
 "hbo:3641b": [
+[
+"bwenu",
+4
+],
+[
+"mwemue",
+4
+],
 [
 "yenu",
 4
@@ -4373,6 +4903,10 @@
 [
 "wenu",
 4
+],
+[
+"kenu",
+3
 ],
 [
 "kumiteeka",
@@ -4383,18 +4917,6 @@
 2
 ],
 [
-"bwenu",
-2
-],
-[
-"kenu",
-2
-],
-[
-"mwemue",
-2
-],
-[
 "wakimipeela",
 2
 ]
@@ -4402,7 +4924,7 @@
 "hbo:3644": [
 [
 "nga",
-3
+4
 ]
 ],
 "hbo:3651": [
@@ -4431,10 +4953,28 @@
 2
 ]
 ],
+"hbo:3671": [
+[
+"mapaapi",
+1
+]
+],
 "hbo:3678": [
 [
 "kitebe",
 4
+]
+],
+"hbo:3684": [
+[
+"kipuba",
+3
+]
+],
+"hbo:3701": [
+[
+"nfolanga",
+2
 ]
 ],
 "hbo:3707": [
@@ -4450,12 +4990,48 @@
 "hbo:3709": [
 [
 "kuboko",
-1
+2
 ]
 ],
 "hbo:3716": [
 [
 "kefira",
+1
+]
+],
+"hbo:3722": [
+[
+"imukitile bupwanikizi",
+1
+],
+[
+"akakite bupwanikizi",
+1
+],
+[
+"ukite bupwanikizi",
+1
+],
+[
+"uliwakita bupwanikizi",
+1
+]
+],
+"hbo:3727": [
+[
+"ntupiko",
+2
+]
+],
+"hbo:3742": [
+[
+"likerubi",
+1
+]
+],
+"hbo:3754": [
+[
+"makaba mizabibu",
 1
 ]
 ],
@@ -4505,6 +5081,12 @@
 1
 ]
 ],
+"hbo:3784": [
+[
+"ndozi",
+1
+]
+],
 "hbo:3789": [
 [
 "tekilembeelue",
@@ -4512,6 +5094,10 @@
 ],
 [
 "mukilembeelue",
+1
+],
+[
+"yaalembelue",
 1
 ],
 [
@@ -4525,22 +5111,28 @@
 1
 ]
 ],
+"hbo:3802": [
+[
+"nkombe",
+1
+]
+],
 "hbo:3807a": [
 [
 "kuti",
-27
+34
 ],
 [
 "ku",
-21
+25
 ],
 [
 "ntanzi",
-18
+20
 ],
 [
 "kuli",
-12
+16
 ],
 [
 "nangue",
@@ -4552,7 +5144,7 @@
 ],
 [
 "ni",
-7
+8
 ],
 [
 "kuba",
@@ -4568,7 +5160,7 @@
 "hbo:3808": [
 [
 "tekuti",
-4
+6
 ],
 [
 "takaba",
@@ -4583,23 +5175,27 @@
 3
 ],
 [
+"tavinda",
+3
+],
+[
+"teuvinda",
+3
+],
+[
 "tauli",
 2
 ],
 [
 "tekuli",
 2
-],
-[
-"tetuvinda",
-1
-],
-[
-"tebanketekele",
-1
 ]
 ],
 "hbo:3820": [
+[
+"mutima",
+12
+],
 [
 "mitima",
 2
@@ -4658,7 +5254,7 @@
 ],
 [
 "waalwile",
-1
+2
 ],
 [
 "balue",
@@ -4671,12 +5267,12 @@
 ],
 "hbo:3899": [
 [
-"mukate",
-3
+"bilio",
+4
 ],
 [
-"bilio",
-2
+"mukate",
+3
 ]
 ],
 "hbo:3905": [
@@ -4698,6 +5294,10 @@
 ],
 [
 "kupoka",
+1
+],
+[
+"kuupoka",
 1
 ]
 ],
@@ -4765,10 +5365,16 @@
 1
 ]
 ],
+"hbo:3956": [
+[
+"lulimi",
+1
+]
+],
 "hbo:3963a": [
 [
 "babo",
-19
+20
 ],
 [
 "yabo",
@@ -4796,7 +5402,7 @@
 ],
 [
 "bwabo",
-3
+5
 ]
 ],
 "hbo:3966": [
@@ -4843,6 +5449,12 @@
 1
 ]
 ],
+"hbo:3972": [
+[
+"kantu",
+1
+]
+],
 "hbo:3988": [
 [
 "tebakikukaana",
@@ -4866,7 +5478,7 @@
 "hbo:4057": [
 [
 "kaseeba",
-9
+10
 ],
 [
 "kaseeba ka",
@@ -4903,6 +5515,10 @@
 ],
 "hbo:4100": [
 [
+"kiki",
+2
+],
+[
 "vikili",
 1
 ],
@@ -4911,11 +5527,11 @@
 1
 ],
 [
-"kiki",
+"kaki",
 1
 ],
 [
-"kaki",
+"kibwezia kiki",
 1
 ]
 ],
@@ -4968,7 +5584,7 @@
 "hbo:4150": [
 [
 "tabernakulo",
-2
+3
 ]
 ],
 "hbo:4155": [
@@ -5017,6 +5633,10 @@
 [
 "talyaafumine taafumine",
 1
+],
+[
+"kufuma",
+1
 ]
 ],
 "hbo:4191": [
@@ -5025,7 +5645,15 @@
 4
 ],
 [
+"baafwile",
+3
+],
+[
 "twaafwile",
+2
+],
+[
+"bafwile",
 2
 ],
 [
@@ -5033,23 +5661,15 @@
 2
 ],
 [
-"baafwile",
-2
-],
-[
 "wafua",
 2
 ],
 [
+"afue",
+1
+],
+[
 "wabepaya",
-1
-],
-[
-"lu aafwile",
-1
-],
-[
-"waakeepawa",
 1
 ]
 ],
@@ -5062,7 +5682,17 @@
 "hbo:4196": [
 [
 "kitale",
-8
+9
+]
+],
+"hbo:4210": [
+[
+"wankebakeba",
+1
+],
+[
+"lilumbo",
+1
 ]
 ],
 "hbo:4241": [
@@ -5145,12 +5775,16 @@
 [
 "kubalua",
 1
+],
+[
+"olia",
+1
 ]
 ],
 "hbo:4325": [
 [
 "menda",
-14
+15
 ],
 [
 "menda a",
@@ -5213,6 +5847,10 @@
 [
 "baakwizuzie",
 1
+],
+[
+"waizwile",
+1
 ]
 ],
 "hbo:4393": [
@@ -5240,6 +5878,12 @@
 ],
 [
 "mukenzi",
+1
+]
+],
+"hbo:4405": [
+[
+"keebo",
 1
 ]
 ],
@@ -5281,6 +5925,10 @@
 2
 ],
 [
+"buteeko",
+2
+],
+[
 "waakaba kubateeka",
 1
 ],
@@ -5295,20 +5943,16 @@
 [
 "wa alukile",
 1
-],
-[
-"buteeko",
-1
 ]
 ],
 "hbo:4428": [
 [
 "likolo",
-47
+49
 ],
 [
 "makolo",
-8
+9
 ]
 ],
 "hbo:4438": [
@@ -5338,35 +5982,35 @@
 "hbo:4480": [
 [
 "kufuma",
-18
+27
 ],
 [
 "mu",
-17
+20
 ],
 [
 "ku",
-17
+18
 ],
 [
 "pa",
-13
+15
 ],
 [
 "kukila",
-9
+10
 ],
 [
 "kufuma ku",
 4
 ],
 [
-"mumbali",
+"pali",
 3
 ],
 [
-"pali",
-2
+"mumbali",
+3
 ]
 ],
 "hbo:4496": [
@@ -5379,6 +6023,12 @@
 [
 "ngelelo",
 2
+]
+],
+"hbo:4513": [
+[
+"nsyaaukaniizie",
+1
 ]
 ],
 "hbo:4519": [
@@ -5403,6 +6053,14 @@
 [
 "mpendua",
 3
+],
+[
+"mpeleezio",
+1
+],
+[
+"ikeepele",
+1
 ]
 ],
 "hbo:4564": [
@@ -5493,6 +6151,10 @@
 ],
 "hbo:4639": [
 [
+"miilo",
+2
+],
+[
 "bikitua",
 1
 ]
@@ -5509,13 +6171,39 @@
 ],
 "hbo:4672": [
 [
+"kukabe",
+1
+],
+[
 "baamusangile",
+1
+],
+[
+"nsyaakisangile",
+1
+],
+[
+"naasangile",
+1
+],
+[
+"nsyaamusangile",
+1
+],
+[
+"lubwaasangilue",
 1
 ]
 ],
 "hbo:4680": [
 [
 "kufinia",
+1
+]
+],
+"hbo:4686b": [
+[
+"bukila",
 1
 ]
 ],
@@ -5538,14 +6226,14 @@
 "hbo:4714": [
 [
 "misri",
-12
-],
-[
-"kya misri",
-1
+13
 ],
 [
 "bamisri",
+2
+],
+[
+"kya misri",
 1
 ]
 ],
@@ -5559,11 +6247,21 @@
 [
 "nghanda",
 1
+],
+[
+"kifuka",
+1
 ]
 ],
 "hbo:4735": [
 [
 "nama",
+1
+]
+],
+"hbo:4745": [
+[
+"kintu",
 1
 ]
 ],
@@ -5644,7 +6342,7 @@
 "hbo:4872": [
 [
 "musa",
-28
+35
 ]
 ],
 "hbo:4886": [
@@ -5666,6 +6364,12 @@
 ],
 [
 "nakusubile",
+1
+]
+],
+"hbo:4900": [
+[
+"kusansamusia",
 1
 ]
 ],
@@ -5739,6 +6443,12 @@
 [
 "buteeko",
 2
+]
+],
+"hbo:4960": [
+[
+"nsikunkulu",
+1
 ]
 ],
 "hbo:4970": [
@@ -5844,6 +6554,12 @@
 "hbo:5019": [
 [
 "nebukadneza",
+1
+]
+],
+"hbo:5027": [
+[
+"wakenta",
 1
 ]
 ],
@@ -5961,6 +6677,12 @@
 1
 ]
 ],
+"hbo:5090": [
+[
+"ulimukunombola",
+1
+]
+],
 "hbo:5104": [
 [
 "mwenzi efrati",
@@ -5974,11 +6696,11 @@
 "hbo:5105a": [
 [
 "fwefue",
-7
+8
 ],
 [
 "wetu",
-5
+6
 ],
 [
 "betu",
@@ -6007,6 +6729,10 @@
 ],
 "hbo:5105b": [
 [
+"akaleete",
+1
+],
+[
 "kumuleeta",
 1
 ],
@@ -6025,6 +6751,10 @@
 [
 "ndikubeezia",
 1
+],
+[
+"kumupususia",
+1
 ]
 ],
 "hbo:5117": [
@@ -6042,6 +6772,10 @@
 ],
 [
 "wamupeele mutende",
+1
+],
+[
+"kuubiika",
 1
 ]
 ],
@@ -6079,6 +6813,12 @@
 [
 "ntimbi",
 2
+]
+],
+"hbo:5148": [
+[
+"kwaakanombola",
+1
 ]
 ],
 "hbo:5152": [
@@ -6119,7 +6859,27 @@
 1
 ]
 ],
+"hbo:5172": [
+[
+"aliwabukilako",
+1
+]
+],
+"hbo:5175": [
+[
+"nzoka",
+3
+],
+[
+"kizoka",
+2
+]
+],
 "hbo:5178": [
+[
+"mukuba",
+2
+],
 [
 "kukakilua",
 1
@@ -6129,11 +6889,21 @@
 [
 "baamwalwile",
 1
+],
+[
+"wamuzeezia",
+1
 ]
 ],
 "hbo:5188": [
 [
 "kwifwanizia",
+1
+]
+],
+"hbo:5193": [
+[
+"naailimbiile",
 1
 ]
 ],
@@ -6195,6 +6965,10 @@
 1
 ],
 [
+"a aipaile",
+1
+],
+[
 "ukabaume",
 1
 ],
@@ -6205,10 +6979,12 @@
 [
 "tuume",
 1
+]
 ],
+"hbo:5251": [
 [
-"waaliumine",
-1
+"mupingo",
+2
 ]
 ],
 "hbo:5254": [
@@ -6306,13 +7082,31 @@
 "hbo:5315": [
 [
 "bukose",
-6
+9
+],
+[
+"tusuulile",
+1
+],
+[
+"mutima",
+1
+],
+[
+"kuipususia",
+1
 ]
 ],
 "hbo:5321": [
 [
 "nafutali",
 3
+]
+],
+"hbo:5329": [
+[
+"mukulu nghimbo",
+1
 ]
 ],
 "hbo:5331": [
@@ -6324,6 +7118,10 @@
 "hbo:5337": [
 [
 "nakupususiizie",
+1
+],
+[
+"kuipususia",
 1
 ]
 ],
@@ -6389,6 +7187,20 @@
 1
 ]
 ],
+"hbo:5391": [
+[
+"yaabasumine",
+1
+],
+[
+"wasumua",
+1
+],
+[
+"yasuma",
+1
+]
+],
 "hbo:5394": [
 [
 "waakakumba",
@@ -6429,6 +7241,10 @@
 2
 ],
 [
+"naupeela",
+1
+],
+[
 "kinaakapeela",
 1
 ],
@@ -6438,10 +7254,6 @@
 ],
 [
 "tusaakule",
-1
-],
-[
-"kukitupeela",
 1
 ]
 ],
@@ -6481,6 +7293,10 @@
 [
 "ulimukwalula",
 1
+],
+[
+"naabambile",
+1
 ]
 ],
 "hbo:5439": [
@@ -6507,6 +7323,10 @@
 ],
 "hbo:5445": [
 [
+"balibautwama",
+1
+],
+[
 "waakatwama",
 1
 ]
@@ -6527,9 +7347,19 @@
 1
 ]
 ],
+"hbo:5490": [
+[
+"mpeleezio",
+1
+]
+],
 "hbo:5493": [
 [
 "bwafuma",
+1
+],
+[
+"afumie",
 1
 ],
 [
@@ -6569,6 +7399,24 @@
 1
 ]
 ],
+"hbo:5526": [
+[
+"kusunga",
+1
+]
+],
+"hbo:5526a": [
+[
+"wansukile",
+1
+]
+],
+"hbo:5531": [
+[
+"bupuba",
+1
+]
+],
 "hbo:5545": [
 [
 "eleela",
@@ -6589,7 +7437,17 @@
 3
 ]
 ],
+"hbo:5559a": [
+[
+"nsela",
+1
+]
+],
 "hbo:5564": [
+[
+"akabiike",
+1
+],
 [
 "apalile kubiika",
 1
@@ -6626,12 +7484,24 @@
 "hbo:5612": [
 [
 "kitabu",
-1
+2
 ]
 ],
 "hbo:5617": [
 [
 "sefarvaimu",
+1
+]
+],
+"hbo:5623": [
+[
+"sargoni",
+1
+]
+],
+"hbo:5645": [
+[
+"malezi",
 1
 ]
 ],
@@ -6699,6 +7569,10 @@
 1
 ],
 [
+"aliwapisia",
+1
+],
+[
 "wingile",
 1
 ],
@@ -6712,10 +7586,6 @@
 ],
 [
 "ba abukile",
-1
-],
-[
-"baali ba abuka",
 1
 ]
 ],
@@ -6758,7 +7628,7 @@
 "hbo:5704": [
 [
 "mpaka",
-26
+29
 ],
 [
 "muyayaya",
@@ -6814,7 +7684,11 @@
 ],
 [
 "unge",
-1
+3
+],
+[
+"tebakili",
+2
 ],
 [
 "bakili",
@@ -6822,6 +7696,10 @@
 ],
 [
 "kyaakasyalako",
+1
+],
+[
+"lingi",
 1
 ]
 ],
@@ -6831,10 +7709,20 @@
 1
 ]
 ],
+"hbo:5766a": [
+[
+"bubi",
+1
+]
+],
 "hbo:5769": [
 [
 "muyayaya",
-6
+12
+],
+[
+"kale",
+1
 ]
 ],
 "hbo:5771": [
@@ -6918,7 +7806,7 @@
 "hbo:5869": [
 [
 "menso",
-17
+19
 ],
 [
 "tusulo",
@@ -6942,11 +7830,11 @@
 "hbo:5921": [
 [
 "pa",
-22
+28
 ],
 [
 "pali",
-7
+9
 ],
 [
 "wa",
@@ -6954,10 +7842,14 @@
 ],
 [
 "peulu",
-3
+6
 ],
 [
 "mu",
+4
+],
+[
+"pa mulandu",
 3
 ],
 [
@@ -6966,10 +7858,6 @@
 ],
 [
 "kyuba",
-2
-],
-[
-"kuli",
 2
 ]
 ],
@@ -7015,11 +7903,21 @@
 ],
 "hbo:5930": [
 [
+"ngelelo kuzizia",
+2
+],
+[
 "ngelelo",
 2
 ],
 [
 "ngelelo ya kuzizia",
+1
+]
+],
+"hbo:5945a": [
+[
+"leza kabezia mpungu",
 1
 ]
 ],
@@ -7032,7 +7930,7 @@
 "hbo:5971": [
 [
 "bantu",
-51
+57
 ],
 [
 "balukale",
@@ -7071,15 +7969,15 @@
 2
 ],
 [
+"nga",
+2
+],
+[
 "tukakukitila",
 1
 ],
 [
 "pamo ni",
-1
-],
-[
-"ali pamo",
 1
 ]
 ],
@@ -7123,7 +8021,25 @@
 2
 ]
 ],
+"hbo:5998": [
+[
+"kunaabombesiizie",
+1
+],
+[
+"inaabombesiizie",
+1
+]
+],
 "hbo:5999": [
+[
+"miilo",
+3
+],
+[
+"kubomba",
+1
+],
 [
 "bulanda",
 1
@@ -7199,16 +8115,34 @@
 1
 ]
 ],
+"hbo:6031a": [
+[
+"babombesie",
+1
+]
+],
 "hbo:6031b": [
 [
 "baimbile",
 1
 ]
 ],
+"hbo:6045": [
+[
+"miilo",
+1
+]
+],
+"hbo:6049": [
+[
+"aliwakita bunghanga",
+1
+]
+],
 "hbo:6051": [
 [
 "lilezi",
-2
+3
 ]
 ],
 "hbo:6060": [
@@ -7328,11 +8262,11 @@
 "hbo:6213": [
 [
 "waakitile",
-10
+12
 ],
 [
 "kukita",
-5
+6
 ],
 [
 "ibaakitile",
@@ -7351,11 +8285,11 @@
 2
 ],
 [
-"naakakwalula",
-1
+"bikitua",
+2
 ],
 [
-"tunaakitile",
+"naakakwalula",
 1
 ]
 ],
@@ -7389,11 +8323,11 @@
 ],
 "hbo:6240": [
 [
-"wa lyanondo ni umo",
-1
+"lyanondo",
+2
 ],
 [
-"lyanondo",
+"wa lyanondo ni umo",
 1
 ]
 ],
@@ -7426,7 +8360,7 @@
 "hbo:6256": [
 [
 "musita",
-3
+6
 ],
 [
 "nsiku",
@@ -7513,6 +8447,12 @@
 1
 ]
 ],
+"hbo:6341": [
+[
+"muteo",
+1
+]
+],
 "hbo:6378": [
 [
 "katondo",
@@ -7531,6 +8471,12 @@
 1
 ]
 ],
+"hbo:6383": [
+[
+"bulibwan mpezia",
+1
+]
+],
 "hbo:6389": [
 [
 "pelegi",
@@ -7538,6 +8484,14 @@
 ]
 ],
 "hbo:6419": [
+[
+"pepa",
+1
+],
+[
+"waabapepeele",
+1
+],
 [
 "waapepele",
 1
@@ -7569,6 +8523,10 @@
 1
 ],
 [
+"lunaalangulukile",
+1
+],
+[
 "waakonkele",
 1
 ]
@@ -7576,7 +8534,11 @@
 "hbo:6440": [
 [
 "ntanzi",
-30
+33
+],
+[
+"menso",
+3
 ],
 [
 "kyuba",
@@ -7588,10 +8550,6 @@
 ],
 [
 "mulandu",
-2
-],
-[
-"menso",
 2
 ],
 [
@@ -7620,6 +8578,12 @@
 ],
 [
 "bazyungulukila",
+1
+]
+],
+"hbo:6456": [
+[
+"mikisi",
 1
 ]
 ],
@@ -7679,6 +8643,12 @@
 3
 ]
 ],
+"hbo:6532": [
+[
+"kipempe",
+1
+]
+],
 "hbo:6539": [
 [
 "persia",
@@ -7713,15 +8683,27 @@
 [
 "lwinoono",
 1
+],
+[
+"uliwabatulumukila",
+1
 ]
 ],
 "hbo:6607": [
+[
+"mulyango",
+1
+],
 [
 "pa mulyango",
 1
 ]
 ],
 "hbo:6629": [
+[
+"mikooko mbuzi",
+1
+],
 [
 "mikooko",
 1
@@ -7782,7 +8764,7 @@
 "hbo:6680": [
 [
 "mwa aniinue",
-2
+3
 ],
 [
 "bi aaniinue",
@@ -7822,6 +8804,12 @@
 "hbo:6685": [
 [
 "bilio",
+1
+]
+],
+"hbo:6696": [
+[
+"wanzyungulukila",
 1
 ]
 ],
@@ -7893,6 +8881,16 @@
 [
 "baakuutilue",
 1
+],
+[
+"aulilila",
+1
+]
+],
+"hbo:6833": [
+[
+"tooni",
+1
 ]
 ],
 "hbo:6835": [
@@ -7910,6 +8908,12 @@
 "hbo:6865": [
 [
 "tiro",
+1
+]
+],
+"hbo:6869": [
+[
+"bwavia",
 1
 ]
 ],
@@ -7977,6 +8981,10 @@
 ],
 "hbo:6912": [
 [
+"balimukuziika",
+1
+],
+[
 "waamuziikile",
 1
 ],
@@ -7995,6 +9003,10 @@
 [
 "kabanga",
 1
+],
+[
+"ntanzi",
+1
 ]
 ],
 "hbo:6939": [
@@ -8010,6 +9022,12 @@
 ],
 [
 "waiswesia",
+1
+]
+],
+"hbo:6944": [
+[
+"kifuka kizuukiisie",
 1
 ]
 ],
@@ -8093,6 +9111,12 @@
 1
 ]
 ],
+"hbo:6973": [
+[
+"tusuulile",
+1
+]
+],
 "hbo:6996": [
 [
 "mwanike",
@@ -8163,6 +9187,12 @@
 1
 ]
 ],
+"hbo:7052": [
+[
+"mpuni",
+1
+]
+],
 "hbo:7058": [
 [
 "bunga",
@@ -8172,6 +9202,24 @@
 "hbo:7068": [
 [
 "bunkua",
+2
+]
+],
+"hbo:7069a": [
+[
+"walengele",
+1
+]
+],
+"hbo:7080": [
+[
+"aliwabuka",
+1
+]
+],
+"hbo:7081": [
+[
+"aliwabuka",
 1
 ]
 ],
@@ -8252,6 +9300,18 @@
 "hbo:7126": [
 [
 "waleeta",
+2
+],
+[
+"mukaleete",
+1
+],
+[
+"akaleete",
+1
+],
+[
+"akaileete",
 1
 ],
 [
@@ -8288,10 +9348,16 @@
 "hbo:7133": [
 [
 "bupe",
-1
+4
 ],
 [
 "wa nama",
+1
+]
+],
+"hbo:7136": [
+[
+"kyaakankitikila",
 1
 ]
 ],
@@ -8387,6 +9453,10 @@
 2
 ],
 [
+"ndikumoneka",
+1
+],
+[
 "mone",
 1
 ],
@@ -8396,10 +9466,6 @@
 ],
 [
 "twamona",
-1
-],
-[
-"batwamwene",
 1
 ]
 ],
@@ -8412,7 +9478,7 @@
 "hbo:7218": [
 [
 "mutue",
-4
+5
 ],
 [
 "mabumba",
@@ -8439,12 +9505,16 @@
 [
 "mambo",
 1
+],
+[
+"bintu mambo",
+1
 ]
 ],
 "hbo:7227": [
 [
 "bengi",
-5
+6
 ],
 [
 "ingi",
@@ -8457,6 +9527,10 @@
 [
 "kwakilile",
 1
+],
+[
+"akata",
+1
 ]
 ],
 "hbo:7227a": [
@@ -8468,6 +9542,10 @@
 "hbo:7230": [
 [
 "lwingi",
+1
+],
+[
+"bwingi",
 1
 ]
 ],
@@ -8522,10 +9600,14 @@
 "hbo:7307": [
 [
 "mweo",
-1
+2
 ],
 [
 "mutima",
+1
+],
+[
+"mwela",
 1
 ]
 ],
@@ -8576,7 +9658,7 @@
 "hbo:7350": [
 [
 "kule",
-2
+3
 ]
 ],
 "hbo:7364": [
@@ -8625,6 +9707,12 @@
 1
 ]
 ],
+"hbo:7404": [
+[
+"kusuluzia",
+1
+]
+],
 "hbo:7414": [
 [
 "rama",
@@ -8645,6 +9733,18 @@
 [
 "kibiipile",
 2
+],
+[
+"ikolele",
+1
+],
+[
+"bubi",
+1
+],
+[
+"ubiipile",
+1
 ]
 ],
 "hbo:7451b": [
@@ -8663,6 +9763,12 @@
 4
 ]
 ],
+"hbo:7454": [
+[
+"malanga",
+1
+]
+],
 "hbo:7458": [
 [
 "nzala",
@@ -8673,11 +9779,21 @@
 [
 "waakasunga",
 1
+],
+[
+"aliwalia",
+1
 ]
 ],
 "hbo:7466": [
 [
 "reu",
+1
+]
+],
+"hbo:7469": [
+[
+"kukumba",
 1
 ]
 ],
@@ -8715,6 +9831,18 @@
 1
 ]
 ],
+"hbo:7521": [
+[
+"waakaipokelela",
+1
+]
+],
+"hbo:7522": [
+[
+"apokelelue",
+1
+]
+],
 "hbo:7535": [
 [
 "inzi",
@@ -8731,10 +9859,36 @@
 1
 ]
 ],
+"hbo:7578a": [
+[
+"nangue",
+2
+],
+[
+"inaakitile",
+1
+],
+[
+"kunaabombesiizie",
+1
+],
+[
+"pantu",
+1
+],
+[
+"likwatua",
+1
+],
+[
+"uliwabatulumukila",
+1
+]
+],
 "hbo:7585": [
 [
 "kilibu",
-1
+2
 ]
 ],
 "hbo:7586": [
@@ -8745,11 +9899,19 @@
 ],
 "hbo:7592": [
 [
+"aliwaipuzia",
+1
+],
+[
 "tebaamwipuziizie",
 1
 ],
 [
 "i aalombele",
+1
+],
+[
+"kinaatonene",
 1
 ]
 ],
@@ -8792,7 +9954,7 @@
 "hbo:7646": [
 [
 "kwikuta",
-1
+2
 ]
 ],
 "hbo:7648": [
@@ -8848,6 +10010,12 @@
 "hbo:7665": [
 [
 "kutyona",
+1
+]
+],
+"hbo:7682": [
+[
+"bwaleepa",
 1
 ]
 ],
@@ -8911,6 +10079,14 @@
 ],
 "hbo:7760": [
 [
+"ukibiike",
+1
+],
+[
+"kukibiika",
+1
+],
+[
 "kubabiikila",
 1
 ],
@@ -8932,14 +10108,6 @@
 ],
 [
 "nsikabiikapo",
-1
-],
-[
-"kuibiika",
-1
-],
-[
-"bwaakaba",
 1
 ]
 ],
@@ -9000,7 +10168,7 @@
 "hbo:7837": [
 [
 "lukeelekeele",
-1
+2
 ]
 ],
 "hbo:7843": [
@@ -9014,6 +10182,10 @@
 ],
 [
 "bakinoone",
+1
+],
+[
+"waabiipia",
 1
 ]
 ],
@@ -9053,6 +10225,12 @@
 1
 ]
 ],
+"hbo:7896": [
+[
+"wabiika",
+1
+]
+],
 "hbo:7901": [
 [
 "kulaala",
@@ -9072,6 +10250,16 @@
 ],
 [
 "waile",
+1
+]
+],
+"hbo:7911": [
+[
+"kubalaba",
+1
+],
+[
+"tebakili balangulukua",
 1
 ]
 ],
@@ -9115,6 +10303,16 @@
 [
 "mukeekalemo",
 1
+],
+[
+"kwikala",
+1
+]
+],
+"hbo:7939": [
+[
+"kilambu",
+1
 ]
 ],
 "hbo:7965": [
@@ -9129,16 +10327,16 @@
 2
 ],
 [
+"itatu",
+2
+],
+[
 "balalume",
 2
 ],
 [
 "atatu",
 2
-],
-[
-"itatu",
-1
 ],
 [
 "ntandala",
@@ -9154,7 +10352,7 @@
 "hbo:7971": [
 [
 "waatumine",
-9
+10
 ],
 [
 "baatumine",
@@ -9219,6 +10417,10 @@
 [
 "baamupoozele",
 1
+],
+[
+"naakupoozele",
+1
 ]
 ],
 "hbo:7998": [
@@ -9276,7 +10478,7 @@
 "hbo:8033": [
 [
 "koko",
-9
+11
 ],
 [
 "kiwaakengila",
@@ -9306,7 +10508,7 @@
 "hbo:8034": [
 [
 "liina",
-5
+6
 ],
 [
 "mukamulilile",
@@ -9333,20 +10535,30 @@
 8
 ]
 ],
+"hbo:8056": [
+[
+"nsansa",
+1
+]
+],
 "hbo:8057": [
 [
 "nsansa",
-2
+3
 ]
 ],
 "hbo:8064": [
+[
+"myulu",
+2
+],
 [
 "lyulu",
 2
 ],
 [
-"myulu",
-1
+"muulu",
+2
 ],
 [
 "mwiulu",
@@ -9478,7 +10690,13 @@
 "hbo:8121": [
 [
 "koba",
-3
+6
+]
+],
+"hbo:8135": [
+[
+"kusuula",
+1
 ]
 ],
 "hbo:8138a": [
@@ -9494,7 +10712,7 @@
 "hbo:8141": [
 [
 "mwaka",
-8
+11
 ],
 [
 "myaka",
@@ -9579,6 +10797,12 @@
 1
 ]
 ],
+"hbo:8201": [
+[
+"waakandile",
+1
+]
+],
 "hbo:8210": [
 [
 "waapongokele",
@@ -9594,6 +10818,12 @@
 "hbo:8248": [
 [
 "kunwinsia",
+1
+]
+],
+"hbo:8267": [
+[
+"bufi",
 1
 ]
 ],
@@ -9616,6 +10846,16 @@
 ],
 [
 "kuuzizia",
+1
+]
+],
+"hbo:8314": [
+[
+"bwimba",
+1
+],
+[
+"kizoka bwimba",
 1
 ]
 ],
@@ -9643,9 +10883,33 @@
 1
 ]
 ],
+"hbo:8393": [
+[
+"kibwezia",
+1
+]
+],
+"hbo:8394": [
+[
+"mulangue",
+1
+]
+],
+"hbo:8398": [
+[
+"byonse bilimo",
+1
+]
+],
 "hbo:8415": [
 [
 "tusulo",
+1
+]
+],
+"hbo:8416": [
+[
+"malumbo",
 1
 ]
 ],
@@ -9656,11 +10920,11 @@
 ],
 [
 "pakati",
-1
+2
 ],
 [
 "mukati",
-1
+2
 ]
 ],
 "hbo:8446": [
@@ -9687,6 +10951,14 @@
 [
 "imwalengwile",
 1
+],
+[
+"kumana",
+1
+],
+[
+"naakebele",
+1
 ]
 ],
 "hbo:8451": [
@@ -9703,12 +10975,12 @@
 ],
 "hbo:8478": [
 [
-"pa kifuka",
-1
+"pansi",
+6
 ],
 [
-"pansi",
-1
+"pa kifuka",
+2
 ],
 [
 "mwinsina",
@@ -9731,6 +11003,10 @@
 ],
 "hbo:8549": [
 [
+"isilemeene",
+1
+],
+[
 "tekuti aye walemeene",
 1
 ],
@@ -9740,6 +11016,10 @@
 ],
 [
 "mutima onse",
+1
+],
+[
+"usilemeene",
 1
 ]
 ],
@@ -9838,6 +11118,12 @@
 "hbo:8659": [
 [
 "tarsisi",
+1
+]
+],
+"hbo:8661": [
+[
+"kiloolo balukale",
 1
 ]
 ],
